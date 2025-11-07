@@ -1,0 +1,21 @@
+# Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# JVM
+*.class
+*.log
+hs_err_pid*
+
+# IDEs and editors
+.idea/
+.project
+.classpath
+.settings/
+.vscode/
+
+# OS files
+.DS_Store
+
+# History folder
+.history/
